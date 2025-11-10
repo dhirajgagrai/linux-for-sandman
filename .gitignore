@@ -54,6 +54,8 @@
 Module.symvers
 modules.order
 
+.DS_Store
+
 #
 # Top-level generic files
 #
